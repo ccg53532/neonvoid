@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEONVOID — a neon vector arena shooter</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #02020a;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    display: block;
+    background: #04040f;
+    box-shadow: 0 0 90px rgba(43, 94, 200, 0.28);
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" aria-label="NEONVOID game canvas"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
